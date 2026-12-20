@@ -5,7 +5,7 @@
   <p>An open-source Android workspace for EEG acquisition, live analysis and local export.</p>
   <p>
     <a href="https://github.com/vexpaer/BrainExporter/actions/workflows/android.yml"><img src="https://github.com/vexpaer/BrainExporter/actions/workflows/android.yml/badge.svg" alt="Android CI" /></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" alt="MIT license" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-black" alt="MITNC-1.0 license" /></a>
     <img src="https://img.shields.io/badge/Android-8.0%2B-black" alt="Android 8.0 and above" />
   </p>
   <p><a href="https://github.com/vexpaer/BrainExporter/releases/latest"><strong>Download APK</strong></a> · <a href="docs/MODULES.md">Module guide</a> · <a href="https://github.com/vexpaer/BrainExporter/issues">Report an issue</a></p>
@@ -87,6 +87,6 @@ Bug reports and focused pull requests are welcome. Include your Android version,
 
 ## License
 
-[MIT](LICENSE) · Built by [Vexpaer](https://github.com/vexpaer).
+[MITNC-1.0](LICENSE) · Built by [Vexpaer](https://github.com/vexpaer).
 
 Vendor firmware and third-party acquisition samples are not included.
